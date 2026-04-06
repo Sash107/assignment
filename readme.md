@@ -13,27 +13,61 @@ A comprehensive platform to transform your startup ideas into data-driven insigh
 ## 🛠️ Installation
 
 ### 1. AI Service (Python)
-- Navigate to the `ai-service` directory: `cd ai-service`
-- Create a `.env` file from `.env.example` and add your Hugging Face API key.
-- Activate the virtual environment: `source .venv/bin/activate`
+- Navigate to the `ai-service` directory:
+  ```bash
+  cd ai-service
+  ```
+- Create a virtual environment:
+  ```bash
+  python -m venv .venv
+  ```
+- Activate the virtual environment:
+  - **Linux/macOS:** `source .venv/bin/activate`
+  - **Windows:** `.venv\Scripts\activate`
+- Install the required dependencies:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Create a `.env` file from `.env.example` and add your Hugging Face API key:
+  ```bash
+  cp .env.example .env
+  ```
 - Run the FastAPI service using uvicorn:
   ```bash
   uvicorn main:app --host 0.0.0.0 --port 8000 --reload
   ```
 
 ### 2. Backend Server (Node.js)
-- Navigate to the `server` directory: `cd server`
-- Create a `.env` file from `.env.example` and add your MongoDB URI.
-- Install the dependencies: `npm install`
+- Navigate to the `server` directory:
+  ```bash
+  cd server
+  ```
+- Create a `.env` file from `.env.example` and add your MongoDB URI:
+  ```bash
+  cp .env.example .env
+  ```
+- Install the dependencies:
+  ```bash
+  npm install
+  ```
 - Start the server:
   ```bash
   npm run dev
   ```
 
 ### 3. Frontend Client (Next.js)
-- Navigate to the `client` directory: `cd client`
-- Create a `.env` file from `.env.example` and ensure `NEXT_PUBLIC_API_URL` points to your backend.
-- Install the dependencies: `npm install`
+- Navigate to the `client` directory:
+  ```bash
+  cd client
+  ```
+- Create a `.env` file from `.env.example` and ensure `NEXT_PUBLIC_API_URL` points to your backend:
+  ```bash
+  cp .env.example .env
+  ```
+- Install the dependencies:
+  ```bash
+  npm install
+  ```
 - Start the development server:
   ```bash
   npm run dev
